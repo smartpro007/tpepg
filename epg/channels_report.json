@@ -11250,12 +11250,6 @@
     "epg_generated": true
   },
   {
-    "id": "tp_1371",
-    "name": "BVG",
-    "provider": "TataPlay",
-    "epg_generated": true
-  },
-  {
     "id": "tp_1254",
     "name": "National News Live",
     "provider": "TataPlay",
