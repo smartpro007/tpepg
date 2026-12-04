@@ -9654,6 +9654,12 @@
     "epg_generated": true
   },
   {
+    "id": "tp_1100",
+    "name": "BIG TV Telugu",
+    "provider": "TataPlay",
+    "epg_generated": true
+  },
+  {
     "id": "tp_1194",
     "name": "BRK News",
     "provider": "TataPlay",
