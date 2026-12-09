@@ -1707,7 +1707,7 @@
     "id": "719",
     "name": "Nepal one",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "722",
@@ -1923,13 +1923,13 @@
     "id": "772",
     "name": "CVR OM Spiritual",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "773",
     "name": "Public Music",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "774",
@@ -1977,7 +1977,7 @@
     "id": "781",
     "name": "Kalinga TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "782",
@@ -1989,7 +1989,7 @@
     "id": "783",
     "name": "K News India",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "784",
@@ -2061,7 +2061,7 @@
     "id": "796",
     "name": "Peppers TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "801",
@@ -2097,7 +2097,7 @@
     "id": "810",
     "name": "Janam TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "814",
@@ -2109,7 +2109,7 @@
     "id": "815",
     "name": "Sonic Hindi",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "816",
@@ -2391,7 +2391,7 @@
     "id": "898",
     "name": "Sun Gemini Music HD",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "899",
@@ -2451,13 +2451,13 @@
     "id": "915",
     "name": "Khabar Fast",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "916",
     "name": "TV 100",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "917",
@@ -2955,7 +2955,7 @@
     "id": "1110",
     "name": "Star Movies Select HD",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1112",
@@ -3381,7 +3381,7 @@
     "id": "1315",
     "name": "HHDL",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1319",
@@ -3399,7 +3399,7 @@
     "id": "1324",
     "name": "Colors Gujarati Cinema",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1325",
@@ -3435,7 +3435,7 @@
     "id": "1335",
     "name": "National Geographic HD",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1338",
@@ -3447,7 +3447,7 @@
     "id": "1340",
     "name": "Nick Malayalam",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1341",
@@ -3483,7 +3483,7 @@
     "id": "1351",
     "name": "Zee TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1354",
@@ -3681,7 +3681,7 @@
     "id": "1418",
     "name": "Ichhapuran Balaji Rajasthan",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1426",
@@ -3879,7 +3879,7 @@
     "id": "1568",
     "name": "Atmadarshan TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1598",
@@ -3963,7 +3963,7 @@
     "id": "1662",
     "name": "Sun Surya Comedy",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1664",
@@ -4209,7 +4209,7 @@
     "id": "1799",
     "name": "Studio Yuva",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1817",
@@ -4323,7 +4323,7 @@
     "id": "1901",
     "name": "Adhyatma TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1906",
@@ -4905,7 +4905,7 @@
     "id": "2932",
     "name": "99 TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "2933",
@@ -4941,7 +4941,7 @@
     "id": "2954",
     "name": "TV45",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "2956",
@@ -5193,7 +5193,7 @@
     "id": "3075",
     "name": "Shemaroo Bollywood",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3083",
@@ -5289,7 +5289,7 @@
     "id": "3100",
     "name": "Star Pravah Picture HD",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3107",
@@ -5301,7 +5301,7 @@
     "id": "3108",
     "name": "Garvi Gujarat Gujarati",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3112",
@@ -5325,25 +5325,25 @@
     "id": "3119",
     "name": "DD Swayam Prabha 24",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3120",
     "name": "DD Swayam Prabha 25",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3121",
     "name": "DD Swayam Prabha 26",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3122",
     "name": "DD Swayam Prabha 27",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3123",
@@ -5523,7 +5523,7 @@
     "id": "3166",
     "name": "Live Times",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3174",
@@ -5553,7 +5553,7 @@
     "id": "3178",
     "name": "Ishwar Vani Tv",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3182",
@@ -5577,7 +5577,7 @@
     "id": "3187",
     "name": "Prabhu Sandesh",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3201",
@@ -6627,7 +6627,7 @@
     "id": "3536",
     "name": "Anand Wari TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3537",
@@ -6663,7 +6663,7 @@
     "id": "3543",
     "name": "Eros Universe Bollywood Cinema",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3544",
@@ -6675,13 +6675,13 @@
     "id": "3546",
     "name": "FIA TCR World Tour",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3548",
     "name": "NKR TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3550",
@@ -6705,13 +6705,13 @@
     "id": "3555",
     "name": "Knock TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3558",
     "name": "ETV News",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3559",
