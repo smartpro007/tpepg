@@ -5415,7 +5415,7 @@
     "id": "3134",
     "name": "DD Swayam Prabha 39",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3135",
@@ -11641,7 +11641,7 @@
   },
   {
     "id": "tp_1796",
-    "name": "Voice TV Urdu",
+    "name": "Metro TV",
     "provider": "TataPlay",
     "epg_generated": true
   },
@@ -11803,7 +11803,7 @@
   },
   {
     "id": "tp_1824",
-    "name": "NSC9",
+    "name": "Suddigara",
     "provider": "TataPlay",
     "epg_generated": true
   },
