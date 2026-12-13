@@ -11901,7 +11901,7 @@
     "id": "tp_1946",
     "name": "Today24 UP/UK",
     "provider": "TataPlay",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "tp_1945",
