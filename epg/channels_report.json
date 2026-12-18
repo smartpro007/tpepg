@@ -6597,7 +6597,7 @@
     "id": "3530",
     "name": "UIPM Pentathlon World Cup",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3531",
@@ -6675,7 +6675,7 @@
     "id": "3546",
     "name": "FIA TCR World Tour",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3548",
@@ -11142,12 +11142,6 @@
     "epg_generated": true
   },
   {
-    "id": "tp_1285",
-    "name": "Sana TV",
-    "provider": "TataPlay",
-    "epg_generated": true
-  },
-  {
     "id": "tp_1284",
     "name": "Sana Plus TV",
     "provider": "TataPlay",
@@ -11198,12 +11192,6 @@
   {
     "id": "tp_1290",
     "name": "TVRI World",
-    "provider": "TataPlay",
-    "epg_generated": true
-  },
-  {
-    "id": "tp_821",
-    "name": "Headlines Tripura",
     "provider": "TataPlay",
     "epg_generated": true
   },
@@ -11349,7 +11337,7 @@
     "id": "tp_1753",
     "name": "Zee Cinema Geo",
     "provider": "TataPlay",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "tp_1002",
@@ -11582,6 +11570,12 @@
   {
     "id": "tp_1462",
     "name": "PULSE 24 NEWS",
+    "provider": "TataPlay",
+    "epg_generated": true
+  },
+  {
+    "id": "tp_1463",
+    "name": "Express News Bharat",
     "provider": "TataPlay",
     "epg_generated": true
   },
@@ -11901,7 +11895,7 @@
     "id": "tp_1946",
     "name": "Today24 UP/UK",
     "provider": "TataPlay",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "tp_1945",
