@@ -11322,12 +11322,6 @@
     "epg_generated": true
   },
   {
-    "id": "tp_1337",
-    "name": "Sristi TV",
-    "provider": "TataPlay",
-    "epg_generated": true
-  },
-  {
     "id": "tp_960",
     "name": "Atmadarshan",
     "provider": "TataPlay",
