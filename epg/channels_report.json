@@ -1755,7 +1755,7 @@
     "id": "729",
     "name": "Sun Gemini Comedy",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "731",
@@ -2325,7 +2325,7 @@
     "id": "882",
     "name": "News11",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "883",
@@ -2355,7 +2355,7 @@
     "id": "891",
     "name": "Sony Ten 2 HD",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "892",
@@ -4125,7 +4125,7 @@
     "id": "1757",
     "name": "NK TV Plus",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1762",
@@ -4143,7 +4143,7 @@
     "id": "1764",
     "name": "Dada Bhagwan Foundation",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1772",
@@ -4215,7 +4215,7 @@
     "id": "1817",
     "name": "NEWS 24 MPCG",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1826",
@@ -5295,7 +5295,7 @@
     "id": "3107",
     "name": "Bhakthi Siri ",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3108",
@@ -5319,7 +5319,7 @@
     "id": "3118",
     "name": "DD Swayam Prabha 23",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3119",
@@ -5373,7 +5373,7 @@
     "id": "3127",
     "name": "DD Swayam Prabha 32",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3128",
@@ -5385,7 +5385,7 @@
     "id": "3129",
     "name": "DD Swayam Prabha 34",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3130",
