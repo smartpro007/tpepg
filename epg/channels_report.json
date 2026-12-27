@@ -33,7 +33,7 @@
     "id": "153",
     "name": "Zee Talkies",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "154",
@@ -51,7 +51,7 @@
     "id": "156",
     "name": "Star Gold HD",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "162",
@@ -537,13 +537,13 @@
     "id": "478",
     "name": "Romedy Now HD",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "479",
     "name": "TLC HD English",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "481",
@@ -597,25 +597,25 @@
     "id": "490",
     "name": "CNBC Bajar",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "491",
     "name": "Mirror Now",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "492",
     "name": "CNN NEWS18",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "493",
     "name": "India Today",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "494",
@@ -1035,7 +1035,7 @@
     "id": "583",
     "name": "DD Kisan",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "585",
@@ -1047,7 +1047,7 @@
     "id": "587",
     "name": "9XM",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "591",
@@ -1083,7 +1083,7 @@
     "id": "596",
     "name": "Jinvani TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "597",
@@ -1167,7 +1167,7 @@
     "id": "613",
     "name": "Newslive",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "614",
@@ -1179,7 +1179,7 @@
     "id": "615",
     "name": "News18 Tamil nadu",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "616",
@@ -1233,7 +1233,7 @@
     "id": "626",
     "name": "Suvarna News",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "627",
@@ -1317,7 +1317,7 @@
     "id": "641",
     "name": "ABP Asmita",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "642",
@@ -1335,7 +1335,7 @@
     "id": "646",
     "name": "NTV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "647",
@@ -1359,7 +1359,7 @@
     "id": "651",
     "name": "Raj News Kannada",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "652",
@@ -1503,7 +1503,7 @@
     "id": "682",
     "name": "Sun Life",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "683",
@@ -1611,7 +1611,7 @@
     "id": "702",
     "name": "DD Oriya",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "703",
@@ -1725,13 +1725,13 @@
     "id": "724",
     "name": "Zee Delhi NCR Haryana",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "725",
     "name": "Kairali News",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "726",
@@ -1755,7 +1755,7 @@
     "id": "729",
     "name": "Sun Gemini Comedy",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "731",
@@ -2325,7 +2325,7 @@
     "id": "882",
     "name": "News11",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "883",
@@ -2355,7 +2355,7 @@
     "id": "891",
     "name": "Sony Ten 2 HD",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "892",
@@ -2835,7 +2835,7 @@
     "id": "1077",
     "name": "Sharnam TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "1078",
@@ -4125,7 +4125,7 @@
     "id": "1757",
     "name": "NK TV Plus",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "1762",
@@ -4143,7 +4143,7 @@
     "id": "1764",
     "name": "Dada Bhagwan Foundation",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "1772",
@@ -4215,7 +4215,7 @@
     "id": "1817",
     "name": "NEWS 24 MPCG",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "1826",
@@ -5025,7 +5025,7 @@
     "id": "3024",
     "name": "India TV Yoga Channel",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3025",
@@ -5043,7 +5043,7 @@
     "id": "3028",
     "name": "BH Style Icons Awards",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3029",
@@ -5079,19 +5079,19 @@
     "id": "3035",
     "name": "Cartoon Network Kannada",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3036",
     "name": "Cartoon Network Malayalam",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3037",
     "name": "Kalyan TV",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3038",
@@ -5169,7 +5169,7 @@
     "id": "3068",
     "name": "Bharat Update",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3069",
@@ -5295,7 +5295,7 @@
     "id": "3107",
     "name": "Bhakthi Siri ",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "3108",
@@ -5319,7 +5319,7 @@
     "id": "3118",
     "name": "DD Swayam Prabha 23",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "3119",
@@ -5349,7 +5349,7 @@
     "id": "3123",
     "name": "DD Swayam Prabha 28",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3124",
@@ -5373,7 +5373,7 @@
     "id": "3127",
     "name": "DD Swayam Prabha 32",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "3128",
@@ -5385,7 +5385,7 @@
     "id": "3129",
     "name": "DD Swayam Prabha 34",
     "provider": "JioTV",
-    "epg_generated": false
+    "epg_generated": true
   },
   {
     "id": "3130",
@@ -5667,13 +5667,13 @@
     "id": "3221",
     "name": "Sri Naga Sai Mandir",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3223",
     "name": "Shark Tank India S5",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3231",
@@ -5697,7 +5697,7 @@
     "id": "3237",
     "name": "Namma Bangalore",
     "provider": "JioTV",
-    "epg_generated": true
+    "epg_generated": false
   },
   {
     "id": "3238",
